@@ -1,0 +1,21 @@
+
+
+<div class="container mt-5">   <ul class="list-group">
+    <li 
+    *ngFor="let post of postsArr"
+    class="list-group-item">
+ {{post.title}}
+    </li>
+ </ul>
+ 
+ 
+ 
+    </div>
+
+     
+<hr>
+     <button 
+     (click)="onLastPostremove()"
+      class="btn btn-primary">Remove Last Post</button>
+ 
+   
